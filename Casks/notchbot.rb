@@ -1,7 +1,7 @@
 # Template for the tap: Casks/notchbot.rb (the placeholders in quotes are filled in by release.yml).
 cask "notchbot" do
-  version "0.2.0"
-  sha256 "8f5097b90a4ce4ce22a60e87e1b98decca1d9d8dba82fc8134f6e371c9bd162a"
+  version "0.3.0"
+  sha256 "44fbb7f3d969a610b945f9e960dfa19d15142523c70506f0d46a5c8ab762e2b1"
 
   url "https://github.com/jdalessandro/notchbot/releases/download/v#{version}/Notchbot-#{version}.dmg"
   name "NotchBot"
